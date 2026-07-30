@@ -1,0 +1,102 @@
+[
+    {
+        "name": "Joshika S",
+        "email": "33307joshika@gmail.com",
+        "phone": "9150983836",
+        "department": "csbs",
+        "gender": "female",
+        "skills": [
+            "python",
+            "java",
+            "html",
+            "sql",
+            "c",
+            "c++"
+        ]
+    },
+    {
+        "name": "Ganga S",
+        "email": "ganag@gamil.com",
+        "phone": "9655932333",
+        "department": "ece",
+        "gender": "female",
+        "skills": [
+            "sql"
+        ]
+    },
+    {
+        "name": "Sadhana suryakumar",
+        "email": "sadhanasuryakumar@gmail.com",
+        "phone": "9874561230",
+        "department": "csbs",
+        "gender": "female",
+        "skills": [
+            "python",
+            "javascript",
+            "html"
+        ]
+    },
+    {
+        "name": "rahul",
+        "email": "rahul@gmail.com",
+        "phone": "2589631470",
+        "department": "cse",
+        "gender": "male",
+        "skills": [
+            "python",
+            "javascript",
+            "css",
+            "c"
+        ]
+    },
+    {
+        "name": "ram",
+        "email": "ram@gmail.com",
+        "phone": "1234567890",
+        "department": "cse",
+        "gender": "male",
+        "skills": [
+            "python",
+            "java",
+            "javascript",
+            "css"
+        ]
+    },
+    {
+        "name": "kalai",
+        "email": "kalai@gmail.com",
+        "phone": "1258963478",
+        "department": "csbs",
+        "gender": "female",
+        "skills": [
+            "java",
+            "css",
+            "c++"
+        ]
+    },
+    {
+        "name": "Navin P T",
+        "email": "navin@gamil.com",
+        "phone": "7531986240",
+        "department": "csbs",
+        "gender": "male",
+        "skills": [
+            "javascript",
+            "html",
+            "css",
+            "sql"
+        ]
+    },
+    {
+        "name": "dhakshatha",
+        "email": "dhaksh@gmail.com",
+        "phone": "3256987410",
+        "department": "csbs",
+        "gender": "female",
+        "skills": [
+            "css",
+            "c",
+            "c++"
+        ]
+    }
+]
